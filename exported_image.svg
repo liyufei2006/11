@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041225"/>
+      <stop offset="0.55" stop-color="#0d2a50"/>
+      <stop offset="1" stop-color="#173d6d"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#243852"/>
+      <stop offset="1" stop-color="#0a1729"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#58c7e8" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <circle cx="1280" cy="230" r="230" fill="none" stroke="#58c7e8" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="1280" cy="230" r="150" fill="none" stroke="#ff8a3d" stroke-opacity="0.18" stroke-width="2"/>
+
+  <path d="M760 1000 L930 420 L1080 420 L1390 1000 Z" fill="url(#road)" opacity="0.9"/>
+  <path d="M1005 990 L1005 880 M1005 810 L1005 735 M1005 675 L1005 625 M1005 575 L1005 540"
+        stroke="#ff8a3d" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+
+  <path d="M1030 430 L870 1000" stroke="#ffffff" stroke-opacity="0.2" stroke-width="3"/>
+  <path d="M1080 430 L1320 1000" stroke="#ffffff" stroke-opacity="0.2" stroke-width="3"/>
+
+  <g opacity="0.85">
+    <rect x="1110" y="500" width="120" height="70" rx="12" fill="#183b63"/>
+    <rect x="1130" y="518" width="42" height="22" rx="5" fill="#58c7e8" opacity="0.65"/>
+    <rect x="1182" y="518" width="30" height="22" rx="5" fill="#58c7e8" opacity="0.4"/>
+    <circle cx="1138" cy="575" r="10" fill="#041225"/>
+    <circle cx="1202" cy="575" r="10" fill="#041225"/>
+  </g>
+
+  <g opacity="0.7">
+    <rect x="820" y="690" width="90" height="52" rx="10" fill="#234d78"/>
+    <rect x="836" y="704" width="30" height="16" rx="4" fill="#58c7e8" opacity="0.55"/>
+    <rect x="874" y="704" width="22" height="16" rx="4" fill="#58c7e8" opacity="0.35"/>
+  </g>
+
+  <g stroke="#58c7e8" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <path d="M1160 350 C1240 390 1260 450 1210 510"/>
+    <path d="M1240 330 C1340 390 1360 480 1290 560"/>
+  </g>
+
+  <circle cx="1160" cy="350" r="7" fill="#ff8a3d"/>
+  <circle cx="1240" cy="330" r="7" fill="#58c7e8"/>
+</svg>
